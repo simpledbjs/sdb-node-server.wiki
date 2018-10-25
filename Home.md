@@ -1,1 +1,2 @@
-Welcome to the sdb-node-server wiki!
+# To Get Started read Getting Started page.
+`*|||*|||`
