@@ -1,2 +1,2 @@
-# To Get Started read Getting Started page.
+# To Get Started read **Get Started** page.
 `*|||*|||`
